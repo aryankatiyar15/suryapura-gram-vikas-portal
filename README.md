@@ -1,5 +1,7 @@
 # 🌾 सूर्यपुरा ग्राम विकास पोर्टल (Suryapura Gram Vikas Portal)
 
+🚀 **[View Live Demo](https://suryapura-gram-vikas-portal-psi.vercel.app/)**
+
 A fictional rural development website created as part of a website development skill assessment.
 
 The project demonstrates a modern, responsive, and mobile-friendly village portal that highlights education, agriculture, road development, digital governance, healthcare, women's empowerment, and community growth.
